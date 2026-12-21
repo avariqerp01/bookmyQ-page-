@@ -1,0 +1,6 @@
+{
+  "name": "BookmyQ by IntellQ",
+  "description": "Connected service operations and growth platform for bookings, live walk-in queues, WhatsApp AI, storefronts, and multi-branch intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
