@@ -92,11 +92,13 @@ export function EditorialImage({
     );
   }
 
+  const isExternal = /^https?:\/\//i.test(src);
+
   return (
     <img
       src={src}
       alt={alt}
-      referrerPolicy="no-referrer"
+      referrerPolicy={isExternal ? 'no-referrer' : undefined}
       onError={() => setFailed(true)}
       className={className}
     />
